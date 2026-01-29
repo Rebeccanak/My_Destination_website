@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination Website</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="section home">
+    <h1>Welcome to Becky Travel Destination !</h1>
+    <p>Your adventure begins here.</p>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="section about">
+    <h2>About Us</h2>
+    <p>We are passionate about helping travelers find their perfect getaway! Explore stunning destinations with us.</p>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations" class="section destinations">
+    <h2>Our Destinations</h2>
+    <div class="destination-grid">
+      <div class="destination">
+        <img src="images/long.jpg" alt="Destination 1">
+        <div class="info">
+          <h3>Beautiful Buildings</h3>
+          <p>Wondered how a breathing taking place looks like.</p>
+        </div>
+      </div>
+      <div class="destination">
+        <img src="images/longzz.jpg" alt="Destination 3">
+        <div class="info">
+          <h3>Nature Demure</h3>
+          <p>More fun places to see here! Welcome.</p>
+        </div>
+      </div>
+      <div class="destination">
+        <img src="images/long.jpg" alt="Destination 3">
+        <div class="info">
+          <h3>More Places </h3>
+          <p>Dreamt of exploring and visiting places, your home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="destinations" class="section destinations">
+    <h2>Our Destinations</h2>
+    <div class="destination-grid">
+      <div class="destination">
+        <img src="images/city.jpg" alt="Destination 1">
+        <div class="info">
+          <h3>Nairobi City</h3>
+          <p>Explore fun places in this place.</p>
+        </div>
+      </div>
+      <div class="destination">
+        <img src="images/anil-baki-durmus-bKGp6Ap3rW4-unsplash.jpg" alt="Destination 2">
+        <div class="info">
+          <h3>Fresh Water</h3>
+          <p>Your favorite spots here.</p>
+        </div>
+      </div>
+      <div class="destination">
+        <img src="images/scaper.jpg" alt="Destination 3">
+        <div class="info">
+          <h3>forest Scenry</h3>
+          <p>Don't think twice you, you made here its amazing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <p>Tel: 0774967801/ 0754597478</p>
+    <p>www.beckytraveldestination.com</p>
+    <p>Have any questions? Feel free to get in touch with us!</p>
+  </section>
+
+  <script>
+    // Smooth Scroll for Navigation
+    document.querySelectorAll('.navbar a').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
